@@ -1,0 +1,13 @@
+<html>
+
+
+<body>
+<a href = {% url 'emp_create' %}>create employee</a>
+
+    <center><h1>Employee List</h1></center>
+{% for x in employees %}
+    <p>{{ x.name }} : {{ x.email }} <a href= {% url 'emp_update' pk=x.pk %}>Update</a><a href= {% url 'emp_delete' pk=x.pk %}>Delete</a></p>
+{% endfor %} 
+
+</body>
+</html>
